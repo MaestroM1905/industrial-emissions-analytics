@@ -1,0 +1,14 @@
+# secrets
+.env
+*.env
+Neo4j-*-Created-*.txt
+.streamlit/secrets.toml
+# python
+__pycache__/
+*.pyc
+.venv/
+# local run artefacts
+database/ingestion_log.csv
+.pytest_cache/
+.vscode/
+.idea/

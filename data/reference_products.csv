@@ -1,0 +1,11 @@
+plant_id,product_id,product_name
+MIS,P-TYR-PCR,Passenger Car Radial Tyre
+MIS,P-TYR-TBR,Truck & Bus Radial Tyre
+MON,P-FRT-URE,Urea
+MON,P-FRT-DAP,Diammonium Phosphate (DAP)
+SIR,P-ALU-ING,Primary Aluminium Ingot
+SIR,P-ALU-BIL,Extrusion Billet
+ZEP,P-TXT-YRN,Cotton Yarn
+ZEP,P-TXT-FAB,Dyed Woven Fabric
+CHI,P-REF-DSL,Diesel (ULSD)
+CHI,P-REF-GSL,Gasoline

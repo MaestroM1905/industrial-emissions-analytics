@@ -1,0 +1,16 @@
+plant_id,plant_name,industry,unit_id,unit_name,capacity_kg_per_interval
+MIS,Mistral,Tyres,MIS-U1,Mixing,60000
+MIS,Mistral,Tyres,MIS-U2,Tyre Building,60000
+MIS,Mistral,Tyres,MIS-U3,Curing Press,60000
+MON,Monsoon,Fertilizer,MON-U1,Ammonia Synthesis,300000
+MON,Monsoon,Fertilizer,MON-U2,Urea Reactor,300000
+MON,Monsoon,Fertilizer,MON-U3,Granulation,300000
+SIR,Sirocco,Aluminium,SIR-U1,Potline (Electrolysis),110000
+SIR,Sirocco,Aluminium,SIR-U2,Anode Plant,110000
+SIR,Sirocco,Aluminium,SIR-U3,Casthouse,110000
+ZEP,Zephyr,Textiles,ZEP-U1,Spinning,25000
+ZEP,Zephyr,Textiles,ZEP-U2,Weaving,25000
+ZEP,Zephyr,Textiles,ZEP-U3,Dyeing & Finishing,25000
+CHI,Chinook,Refining,CHI-U1,Crude Distillation,1500000
+CHI,Chinook,Refining,CHI-U2,Fluid Catalytic Cracker,1500000
+CHI,Chinook,Refining,CHI-U3,Hydrotreater,1500000
