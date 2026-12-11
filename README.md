@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on **synthetic** industrial data: five simulated plants, 2-hour readings of production and CO₂e emissions, stored as a graph in Neo4j and explored in a Streamlit dashboard.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://industrial-emissions-analytics.streamlit.app/
 
 <!-- Add screenshots: docs/overview.png, docs/intensity.png, docs/graph.png -->
 ![Dashboard overview](docs/overview.png)
