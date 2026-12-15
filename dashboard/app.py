@@ -14,7 +14,8 @@ data = cm.get_data()
 cm.render_sidebar(data)
 
 pages = [
-    st.Page("views/overview.py", title="Overview", icon=":material/dashboard:", default=True),
+    st.Page("views/home.py", title="Home", icon=":material/home:", default=True),
+    st.Page("views/overview.py", title="Overview", icon=":material/dashboard:"),
     st.Page("views/intensity.py", title="Emission intensity", icon=":material/show_chart:"),
     st.Page("views/comparative.py", title="Comparative analysis", icon=":material/compare_arrows:"),
     st.Page("views/anomalies.py", title="Anomalies", icon=":material/warning:"),

@@ -30,7 +30,7 @@ Python generator  ->  CSV  ->  Python loader  ->  Neo4j AuraDB (graph)
 - **Graph model:** `(:Plant)-[:HAS_UNIT]->(:ProductionUnit)`, `(:Plant)-[:PRODUCES]->(:Product)`, `(:Plant)-[:HAS_READING]->(:ProductionReading)-[:OF_PRODUCT]->(:Product)`
 - **Ingestion:** batched, idempotent `MERGE` loads with an ingestion log (Python loader).
 - **Analytics:** daily / weekly / monthly aggregation, rolling intensity, mix-adjusted intensity, correlations, Z-score anomalies, detector stress test. Intensity is always total emissions ÷ total production, never an average of ratios.
-- **Dashboard:** five pages (Overview, Emission intensity, Comparative analysis, Anomalies, Graph explorer). Falls back to the bundled CSV if the database is unreachable.
+- **Dashboard:** six pages (an animated Home page, Overview, Emission intensity, Comparative analysis, Anomalies, Graph explorer). Falls back to the bundled CSV if the database is unreachable.
 - **Tests:** 17 unit tests with hand-calculated expected values, plus a database verification script that cross-checks totals against the CSV.
 
 ## Run it locally
