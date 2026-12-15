@@ -5,7 +5,7 @@ An end-to-end analytics project on **synthetic** industrial data: five simulated
 **Live demo:** https://industrial-emissions-analytics.streamlit.app/
 
 <!-- Add screenshots: docs/overview.png, docs/intensity.png, docs/graph.png -->
-![Dashboard overview](Overview.png)
+![Dashboard overview](docs/overview.png)
 
 ## What it answers
 
